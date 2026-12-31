@@ -35,7 +35,7 @@ else if(x == c){
     std::cout << "You are going into 3rd grade! ";
 }
 else if(x == n){
-    std::cout << "You are going into 4nd grade! ";
+    std::cout << "You are going into 4th grade! ";
 }
 else if(x == e){
     std::cout << "You are going into 5th grade! ";
