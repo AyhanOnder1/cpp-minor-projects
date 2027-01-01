@@ -22,7 +22,7 @@ g++ Calculator.cpp -o Calculator
 ./Calculator
 ```
 
-In Interview, answer each question with one word.
+
 
 ## Credits
 
