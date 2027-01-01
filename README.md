@@ -27,4 +27,4 @@ g++ Calculator.cpp -o Calculator
 ## Credits
 
 - Code by Ayhan Onder
-- Tutorial channel used while learning: https://www.youtube.com/@Brackeys
+- Tutorial channel used while learning: https://www.youtube.com/@BroCodez
