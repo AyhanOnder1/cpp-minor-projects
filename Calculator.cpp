@@ -29,7 +29,7 @@ if(op == '+'){
         std::cout << "You are overrating us!";
     }
     else if(x == 10){
-        std::cout << "Thanks for your mind!";
+        std::cout << "Thanks for your opinion!";
     }
     else if(x >= 8){
         std::cout << "You are welcome again!";
