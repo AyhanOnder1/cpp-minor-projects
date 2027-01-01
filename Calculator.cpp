@@ -13,7 +13,7 @@ char op;
     std::cout << "************** CALCULATOR **************"<< std::endl;
 
     std::cout << "s = Square Root, p = Power" << std::endl;
-    std::cout << "Choose a operator (+, -, /, *, s, p): ";
+    std::cout << "Choose an operator (+, -, /, *, s, p): ";
     std::cin >> op;
 
 
@@ -26,7 +26,7 @@ if(op == '+'){
     std::cout << "Rate us 1/10: ";
     std::cin >> x;
     if (x >= 11){
-        std::cout << "You are overating us!";
+        std::cout << "You are overrating us!";
     }
     else if(x == 10){
         std::cout << "Thanks for your mind!";
@@ -44,7 +44,7 @@ if(op == '+'){
         std::cout << "Why didn't you like it!? ";
         std::cin >> b;
         std::cout << "We will do our best to improve it!";
-    }        
+    }       
 }
 else if(op == '-'){
     std::cout << "Choose number 1: ";
@@ -58,7 +58,7 @@ else if(op == '-'){
         std::cout << "You are overating us!";
     }
     else if(x == 10){
-        std::cout << "Thanks for your mind!";
+        std::cout << "Thanks for your opinion!";
     }
     else if(x >= 8){
         std::cout << "You are welcome again!";
