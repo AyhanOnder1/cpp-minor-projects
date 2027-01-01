@@ -55,7 +55,7 @@ else if(op == '-'){
     std::cout << "Rate us 1/10: ";
     std::cin >> x;
     if (x >= 11){
-        std::cout << "You are overating us!";
+        std::cout << "You are overrating us!";
     }
     else if(x == 10){
         std::cout << "Thanks for your opinion!";
@@ -84,10 +84,10 @@ else if(op == '*'){
     std::cout << "Rate us 1/10: ";
     std::cin >> x;
     if (x >= 11){
-        std::cout << "You are overating us!";
+        std::cout << "You are overrating us!";
     }
     else if(x == 10){
-        std::cout << "Thanks for your mind!";
+        std::cout << "Thanks for your opinion!";
     }
     else if(x >= 8){
         std::cout << "You are welcome again!";
@@ -113,10 +113,10 @@ else if(op == '/'){
     std::cout << "Rate us 1/10: ";
     std::cin >> x;
     if (x >= 11){
-        std::cout << "You are overating us!";
+        std::cout << "You are overrating us!";
     }
     else if(x == 10){
-        std::cout << "Thanks for your mind!";
+        std::cout << "Thanks for your opinion!";
     }
     else if(x >= 8){
         std::cout << "You are welcome again!";
@@ -140,10 +140,10 @@ else if(op == 's'){
     std::cout << "Rate us 1/10: ";
     std::cin >> x;
     if (x >= 11){
-        std::cout << "You are overating us!";
+        std::cout << "You are overrating us!";
     }
     else if(x == 10){
-        std::cout << "Thanks for your mind!";
+        std::cout << "Thanks for your opinion!";
     }
     else if(x >= 8){
         std::cout << "You are welcome again!";
@@ -169,10 +169,10 @@ else if(op == 'p'){
     std::cout << "Rate us 1/10: ";
     std::cin >> x;
     if (x >= 11){
-        std::cout << "You are overating us!";
+        std::cout << "You are overrating us!";
     }
     else if(x == 10){
-        std::cout << "Thanks for your mind!";
+        std::cout << "Thanks for your opinion!";
     }
     else if(x >= 8){
         std::cout << "You are welcome again!";
